@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thubelihle Cyprian Mdluli — Aspiring Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Thubelihle Cyprian Mdluli (TCM), an aspiring software developer in South Africa focused on web development, Android applications, and UI/UX design."
+    />
+    <meta name="author" content="Thubelihle Cyprian Mdluli" />
+    <meta
+      name="keywords"
+      content="Thubelihle Cyprian Mdluli, TCM, Aspiring Software Developer, South Africa, Web Development, Android Development, UI/UX Design, eKhaya Student Village"
+    />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Thubelihle Cyprian Mdluli" />
+    <meta property="og:title" content="Thubelihle Cyprian Mdluli — Aspiring Software Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Thubelihle Cyprian Mdluli (TCM), an aspiring software developer in South Africa focused on web development, Android applications, and UI/UX design."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Thubelihle Cyprian Mdluli — Aspiring Software Developer" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Thubelihle Cyprian Mdluli (TCM), an aspiring software developer in South Africa focused on web development, Android applications, and UI/UX design."
+    />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="alternate icon" href="./favicon.ico" />
+
+    <!-- Fonts matching eKhaya Student Village: Sora (Display), Inter (Body), JetBrains Mono (Technical Indexes) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Thubelihle Cyprian Mdluli",
+        "alternateName": "TCM",
+        "jobTitle": "Aspiring Software Developer",
+        "description": "Aspiring software developer passionate about technology, web applications, Android development, property technology, and UI/UX design.",
+        "email": "mailto:thuberhmunturh03@gmail.com",
+        "sameAs": [
+          "https://github.com/thuberhmunturh03-hue/Thubelihle-Mdluli",
+          "https://www.linkedin.com/in/thubelihle-cyprian-mdluli-02a73b422"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "ZA"
+        },
+        "knowsAbout": [
+          "Web Development",
+          "React",
+          "TypeScript",
+          "Kotlin",
+          "Android Application Development",
+          "Python",
+          "UI/UX Design"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('tcm-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#fbfcfe] text-[#14161b] dark:bg-[#10111a] dark:text-[#f8f8f8] antialiased selection:bg-[#5a37d1] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

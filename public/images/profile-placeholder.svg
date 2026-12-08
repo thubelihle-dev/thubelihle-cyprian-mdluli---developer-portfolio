@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="600" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14131E" />
+      <stop offset="55%" stop-color="#0E0D16" />
+      <stop offset="100%" stop-color="#1D1433" />
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bgGrad)" />
+  <rect width="600" height="720" fill="url(#purpleGlow)" />
+  <g opacity="0.16" stroke="#A78BFA" stroke-width="1">
+    <line x1="0" y1="144" x2="600" y2="144" />
+    <line x1="0" y1="288" x2="600" y2="288" />
+    <line x1="0" y1="432" x2="600" y2="432" />
+    <line x1="0" y1="576" x2="600" y2="576" />
+    <line x1="150" y1="0" x2="150" y2="720" />
+    <line x1="300" y1="0" x2="300" y2="720" />
+    <line x1="450" y1="0" x2="450" y2="720" />
+  </g>
+  <rect x="44" y="44" width="512" height="632" rx="20" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.5" />
+  <circle cx="300" cy="280" r="108" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.5" />
+  <circle cx="300" cy="280" r="88" fill="#181626" stroke="#7C3AED" stroke-opacity="0.65" stroke-width="2" />
+  <text x="300" y="294" text-anchor="middle" fill="#F4F4F8" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" letter-spacing="6">TCM</text>
+  <text x="300" y="452" text-anchor="middle" fill="#F4F4F8" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600">Thubelihle Cyprian Mdluli</text>
+  <text x="300" y="486" text-anchor="middle" fill="#C4B5FD" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" letter-spacing="1.5">ASPIRING SOFTWARE DEVELOPER</text>
+  <rect x="148" y="544" width="304" height="44" rx="10" fill="#181626" stroke="#8B5CF6" stroke-opacity="0.35" />
+  <text x="300" y="571" text-anchor="middle" fill="#B4B4C6" font-family="monospace" font-size="12">Replace via public/images/profile.jpg</text>
+</svg>
